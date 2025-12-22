@@ -62,5 +62,4 @@ Ako je sve ok treba se pojaviti poveznica za server.
 Otvori xampp ii pokreni Apache i MySQL klikom na start
 
 Potom u terminalu treba se poozicionirati u backend te pokrenuti: `php artisan migrate`
-
-
+Pristup bazi podataka može se na ovoj stranici : *localhost/phpmyadmin*

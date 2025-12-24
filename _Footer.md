@@ -1,0 +1,1 @@
+### Ovo je početna stranica za projekt, u daljnjim wiki-ija ima više toga (antonio gledati malo bolje)

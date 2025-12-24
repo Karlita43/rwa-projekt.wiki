@@ -1,1 +1,1 @@
-### Ovo je početna stranica za projekt, u daljnjim wiki-ija ima više toga (antonio gledati malo bolje)
+### Ovo je početna stranica za projekt, u daljnjim wiki-ija ima više toga (Antonio gledati malo bolje jer nisam stavila to u home wiki)

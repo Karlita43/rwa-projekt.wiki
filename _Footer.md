@@ -1,1 +1,2 @@
-### Ovo je početna stranica za projekt, u daljnjim wiki-ija ima više toga (Antonio gledati malo bolje jer nisam stavila to u home wiki)
+### Ovo je početna stranica za projekt, u daljnjim wiki-ija ima više toga (Antonio gledati malo)
+![alt](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2poZzV4cnRuYzRrdmdyZmJ4eXJydWJlbzFsZWwyMmQ5MW9jM3dpNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/UTjjT6id1AqYugpGbh/giphy.gif)
